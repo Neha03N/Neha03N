@@ -1,4 +1,4 @@
-## Hi there 👋# 💫 About Me:
+## Neha Nikhade
 I'M currently working on cloud computing i had word in react i also had an intrest in Ml and Ai<br>I like to collaborate with startups and events which takes developers to abroad<br>i am very enthastic and also a samart learner
 
 
